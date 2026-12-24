@@ -1,0 +1,1242 @@
+[
+ {
+  "text": "Paris,",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "text": "1925.",
+  "start": 0.72,
+  "end": 1.68
+ },
+ {
+  "text": "The",
+  "start": 3.06,
+  "end": 3.18
+ },
+ {
+  "text": "Eiffel",
+  "start": 3.18,
+  "end": 3.6
+ },
+ {
+  "text": "Tower",
+  "start": 3.6,
+  "end": 3.92
+ },
+ {
+  "text": "is",
+  "start": 3.92,
+  "end": 4.26
+ },
+ {
+  "text": "rusting",
+  "start": 4.26,
+  "end": 4.8
+ },
+ {
+  "text": "and",
+  "start": 4.8,
+  "end": 5.28
+ },
+ {
+  "text": "it",
+  "start": 5.28,
+  "end": 5.38
+ },
+ {
+  "text": "costs",
+  "start": 5.38,
+  "end": 5.6
+ },
+ {
+  "text": "a",
+  "start": 5.6,
+  "end": 5.88
+ },
+ {
+  "text": "fortune",
+  "start": 5.88,
+  "end": 6.18
+ },
+ {
+  "text": "to",
+  "start": 6.18,
+  "end": 6.52
+ },
+ {
+  "text": "repair.",
+  "start": 6.52,
+  "end": 6.82
+ },
+ {
+  "text": "The",
+  "start": 7.76,
+  "end": 7.82
+ },
+ {
+  "text": "newspaper",
+  "start": 7.82,
+  "end": 8.14
+ },
+ {
+  "text": "says",
+  "start": 8.14,
+  "end": 8.78
+ },
+ {
+  "text": "maybe",
+  "start": 9.24,
+  "end": 9.52
+ },
+ {
+  "text": "the",
+  "start": 9.52,
+  "end": 9.82
+ },
+ {
+  "text": "city",
+  "start": 9.82,
+  "end": 10.08
+ },
+ {
+  "text": "should",
+  "start": 10.08,
+  "end": 10.34
+ },
+ {
+  "text": "get",
+  "start": 10.34,
+  "end": 10.52
+ },
+ {
+  "text": "rid",
+  "start": 10.52,
+  "end": 10.72
+ },
+ {
+  "text": "of",
+  "start": 10.72,
+  "end": 10.86
+ },
+ {
+  "text": "it.",
+  "start": 10.86,
+  "end": 11.0
+ },
+ {
+  "text": "Victor",
+  "start": 11.78,
+  "end": 11.96
+ },
+ {
+  "text": "Lustig",
+  "start": 11.96,
+  "end": 12.52
+ },
+ {
+  "text": "reads",
+  "start": 12.52,
+  "end": 12.76
+ },
+ {
+  "text": "that",
+  "start": 12.76,
+  "end": 13.16
+ },
+ {
+  "text": "and",
+  "start": 13.16,
+  "end": 13.4
+ },
+ {
+  "text": "sees",
+  "start": 13.4,
+  "end": 13.64
+ },
+ {
+  "text": "money.",
+  "start": 13.64,
+  "end": 14.06
+ },
+ {
+  "text": "He",
+  "start": 15.0,
+  "end": 15.12
+ },
+ {
+  "text": "is",
+  "start": 15.12,
+  "end": 15.26
+ },
+ {
+  "text": "not",
+  "start": 15.26,
+  "end": 15.48
+ },
+ {
+  "text": "a",
+  "start": 15.48,
+  "end": 15.62
+ },
+ {
+  "text": "builder.",
+  "start": 15.62,
+  "end": 15.88
+ },
+ {
+  "text": "He",
+  "start": 16.46,
+  "end": 16.52
+ },
+ {
+  "text": "is",
+  "start": 16.52,
+  "end": 16.66
+ },
+ {
+  "text": "a",
+  "start": 16.66,
+  "end": 16.76
+ },
+ {
+  "text": "con",
+  "start": 16.76,
+  "end": 16.98
+ },
+ {
+  "text": "man.",
+  "start": 16.98,
+  "end": 17.42
+ },
+ {
+  "text": "First,",
+  "start": 18.52,
+  "end": 18.8
+ },
+ {
+  "text": "he",
+  "start": 19.1,
+  "end": 19.16
+ },
+ {
+  "text": "orders",
+  "start": 19.16,
+  "end": 19.44
+ },
+ {
+  "text": "fake",
+  "start": 19.44,
+  "end": 19.72
+ },
+ {
+  "text": "government",
+  "start": 19.72,
+  "end": 20.14
+ },
+ {
+  "text": "paper.",
+  "start": 20.14,
+  "end": 20.54
+ },
+ {
+  "text": "Then",
+  "start": 21.5,
+  "end": 21.54
+ },
+ {
+  "text": "he",
+  "start": 21.54,
+  "end": 21.68
+ },
+ {
+  "text": "invites",
+  "start": 21.68,
+  "end": 22.04
+ },
+ {
+  "text": "scrap",
+  "start": 22.04,
+  "end": 22.32
+ },
+ {
+  "text": "metal",
+  "start": 22.32,
+  "end": 22.76
+ },
+ {
+  "text": "dealers",
+  "start": 22.76,
+  "end": 23.02
+ },
+ {
+  "text": "to",
+  "start": 23.02,
+  "end": 23.7
+ },
+ {
+  "text": "a",
+  "start": 23.7,
+  "end": 23.84
+ },
+ {
+  "text": "very",
+  "start": 23.84,
+  "end": 24.12
+ },
+ {
+  "text": "expensive",
+  "start": 24.12,
+  "end": 24.56
+ },
+ {
+  "text": "hotel.",
+  "start": 24.56,
+  "end": 25.04
+ },
+ {
+  "text": "He",
+  "start": 26.26,
+  "end": 26.34
+ },
+ {
+  "text": "says",
+  "start": 26.34,
+  "end": 26.6
+ },
+ {
+  "text": "he",
+  "start": 26.6,
+  "end": 26.96
+ },
+ {
+  "text": "works",
+  "start": 26.96,
+  "end": 27.26
+ },
+ {
+  "text": "for",
+  "start": 27.26,
+  "end": 27.54
+ },
+ {
+  "text": "the",
+  "start": 27.54,
+  "end": 27.64
+ },
+ {
+  "text": "government",
+  "start": 27.64,
+  "end": 27.96
+ },
+ {
+  "text": "and",
+  "start": 27.96,
+  "end": 28.98
+ },
+ {
+  "text": "he",
+  "start": 28.98,
+  "end": 29.08
+ },
+ {
+  "text": "tells",
+  "start": 29.08,
+  "end": 29.28
+ },
+ {
+  "text": "them",
+  "start": 29.28,
+  "end": 29.58
+ },
+ {
+  "text": "a",
+  "start": 29.58,
+  "end": 29.7
+ },
+ {
+  "text": "secret.",
+  "start": 29.7,
+  "end": 30.06
+ },
+ {
+  "text": "The",
+  "start": 31.24,
+  "end": 31.3
+ },
+ {
+  "text": "Eiffel",
+  "start": 31.3,
+  "end": 31.68
+ },
+ {
+  "text": "Tower",
+  "start": 31.68,
+  "end": 31.86
+ },
+ {
+  "text": "is",
+  "start": 31.86,
+  "end": 32.2
+ },
+ {
+  "text": "for",
+  "start": 32.2,
+  "end": 32.34
+ },
+ {
+  "text": "sale",
+  "start": 32.34,
+  "end": 32.64
+ },
+ {
+  "text": "as",
+  "start": 32.64,
+  "end": 33.28
+ },
+ {
+  "text": "scrap.",
+  "start": 33.28,
+  "end": 33.58
+ },
+ {
+  "text": "7",
+  "start": 34.88,
+  "end": 35.18
+ },
+ {
+  "text": ",000",
+  "start": 35.18,
+  "end": 35.7
+ },
+ {
+  "text": "tons",
+  "start": 35.7,
+  "end": 35.9
+ },
+ {
+  "text": "of",
+  "start": 35.9,
+  "end": 36.2
+ },
+ {
+  "text": "iron",
+  "start": 36.2,
+  "end": 36.58
+ },
+ {
+  "text": "to",
+  "start": 36.58,
+  "end": 37.16
+ },
+ {
+  "text": "the",
+  "start": 37.16,
+  "end": 37.26
+ },
+ {
+  "text": "highest",
+  "start": 37.26,
+  "end": 37.64
+ },
+ {
+  "text": "bidder.",
+  "start": 37.64,
+  "end": 38.0
+ },
+ {
+  "text": "But",
+  "start": 38.82,
+  "end": 38.92
+ },
+ {
+  "text": "tell",
+  "start": 38.92,
+  "end": 39.1
+ },
+ {
+  "text": "nobody",
+  "start": 39.1,
+  "end": 39.56
+ },
+ {
+  "text": "the",
+  "start": 39.56,
+  "end": 40.24
+ },
+ {
+  "text": "public",
+  "start": 40.24,
+  "end": 40.52
+ },
+ {
+  "text": "would",
+  "start": 40.52,
+  "end": 40.74
+ },
+ {
+  "text": "be",
+  "start": 40.74,
+  "end": 40.88
+ },
+ {
+  "text": "furious.",
+  "start": 40.88,
+  "end": 41.32
+ },
+ {
+  "text": "One",
+  "start": 42.56,
+  "end": 42.76
+ },
+ {
+  "text": "dealer",
+  "start": 42.76,
+  "end": 43.04
+ },
+ {
+  "text": "wants",
+  "start": 43.04,
+  "end": 43.38
+ },
+ {
+  "text": "it",
+  "start": 43.38,
+  "end": 43.56
+ },
+ {
+  "text": "badly,",
+  "start": 43.56,
+  "end": 43.84
+ },
+ {
+  "text": "Andrei",
+  "start": 44.48,
+  "end": 44.92
+ },
+ {
+  "text": "Poisson.",
+  "start": 44.92,
+  "end": 45.28
+ },
+ {
+  "text": "He",
+  "start": 46.06,
+  "end": 46.28
+ },
+ {
+  "text": "is",
+  "start": 46.28,
+  "end": 46.42
+ },
+ {
+  "text": "new",
+  "start": 46.42,
+  "end": 46.62
+ },
+ {
+  "text": "in",
+  "start": 46.62,
+  "end": 46.82
+ },
+ {
+  "text": "Paris",
+  "start": 46.82,
+  "end": 47.22
+ },
+ {
+  "text": "and",
+  "start": 47.22,
+  "end": 47.84
+ },
+ {
+  "text": "he",
+  "start": 47.84,
+  "end": 47.94
+ },
+ {
+  "text": "wants",
+  "start": 47.94,
+  "end": 48.14
+ },
+ {
+  "text": "to",
+  "start": 48.14,
+  "end": 48.38
+ },
+ {
+  "text": "be",
+  "start": 48.38,
+  "end": 48.5
+ },
+ {
+  "text": "somebody.",
+  "start": 48.5,
+  "end": 48.82
+ },
+ {
+  "text": "But",
+  "start": 49.78,
+  "end": 50.0
+ },
+ {
+  "text": "something",
+  "start": 50.0,
+  "end": 50.24
+ },
+ {
+  "text": "feels",
+  "start": 50.24,
+  "end": 50.74
+ },
+ {
+  "text": "wrong.",
+  "start": 50.74,
+  "end": 51.16
+ },
+ {
+  "text": "So",
+  "start": 52.22,
+  "end": 52.26
+ },
+ {
+  "text": "Lustig",
+  "start": 52.26,
+  "end": 52.8
+ },
+ {
+  "text": "meets",
+  "start": 52.8,
+  "end": 53.06
+ },
+ {
+  "text": "him",
+  "start": 53.06,
+  "end": 53.28
+ },
+ {
+  "text": "alone",
+  "start": 53.28,
+  "end": 53.6
+ },
+ {
+  "text": "and",
+  "start": 53.6,
+  "end": 54.3
+ },
+ {
+  "text": "complains",
+  "start": 54.3,
+  "end": 54.66
+ },
+ {
+  "text": "about",
+  "start": 54.66,
+  "end": 55.16
+ },
+ {
+  "text": "his",
+  "start": 55.16,
+  "end": 55.36
+ },
+ {
+  "text": "salary.",
+  "start": 55.36,
+  "end": 55.74
+ },
+ {
+  "text": "Poisson",
+  "start": 56.64,
+  "end": 57.02
+ },
+ {
+  "text": "understands",
+  "start": 57.02,
+  "end": 57.46
+ },
+ {
+  "text": "he",
+  "start": 57.46,
+  "end": 58.36
+ },
+ {
+  "text": "wants",
+  "start": 58.36,
+  "end": 58.58
+ },
+ {
+  "text": "a",
+  "start": 58.58,
+  "end": 58.74
+ },
+ {
+  "text": "bribe",
+  "start": 58.74,
+  "end": 58.98
+ },
+ {
+  "text": "and",
+  "start": 58.98,
+  "end": 60.08
+ },
+ {
+  "text": "only",
+  "start": 60.08,
+  "end": 60.42
+ },
+ {
+  "text": "a",
+  "start": 60.42,
+  "end": 60.56
+ },
+ {
+  "text": "real",
+  "start": 60.56,
+  "end": 60.78
+ },
+ {
+  "text": "official",
+  "start": 60.78,
+  "end": 61.14
+ },
+ {
+  "text": "asks",
+  "start": 61.14,
+  "end": 61.6
+ },
+ {
+  "text": "for",
+  "start": 61.6,
+  "end": 61.9
+ },
+ {
+  "text": "a",
+  "start": 61.9,
+  "end": 62.0
+ },
+ {
+  "text": "bribe.",
+  "start": 62.0,
+  "end": 62.34
+ },
+ {
+  "text": "So",
+  "start": 63.48,
+  "end": 63.66
+ },
+ {
+  "text": "Poisson",
+  "start": 63.66,
+  "end": 64.12
+ },
+ {
+  "text": "pays",
+  "start": 64.12,
+  "end": 64.36
+ },
+ {
+  "text": "the",
+  "start": 64.36,
+  "end": 64.62
+ },
+ {
+  "text": "bribe",
+  "start": 64.62,
+  "end": 64.88
+ },
+ {
+  "text": "and",
+  "start": 64.88,
+  "end": 65.6
+ },
+ {
+  "text": "he",
+  "start": 65.6,
+  "end": 65.68
+ },
+ {
+  "text": "pays",
+  "start": 65.68,
+  "end": 65.96
+ },
+ {
+  "text": "for",
+  "start": 65.96,
+  "end": 66.24
+ },
+ {
+  "text": "the",
+  "start": 66.24,
+  "end": 66.36
+ },
+ {
+  "text": "tower.",
+  "start": 66.36,
+  "end": 66.72
+ },
+ {
+  "text": "Lustig",
+  "start": 67.78,
+  "end": 68.16
+ },
+ {
+  "text": "takes",
+  "start": 68.16,
+  "end": 68.36
+ },
+ {
+  "text": "the",
+  "start": 68.36,
+  "end": 68.66
+ },
+ {
+  "text": "cash",
+  "start": 68.66,
+  "end": 68.88
+ },
+ {
+  "text": "and",
+  "start": 68.88,
+  "end": 69.52
+ },
+ {
+  "text": "runs",
+  "start": 69.52,
+  "end": 69.76
+ },
+ {
+  "text": "to",
+  "start": 69.76,
+  "end": 70.04
+ },
+ {
+  "text": "Austria.",
+  "start": 70.04,
+  "end": 70.58
+ },
+ {
+  "text": "Every",
+  "start": 71.52,
+  "end": 71.78
+ },
+ {
+  "text": "day",
+  "start": 71.78,
+  "end": 72.08
+ },
+ {
+  "text": "he",
+  "start": 72.08,
+  "end": 72.38
+ },
+ {
+  "text": "checks",
+  "start": 72.38,
+  "end": 72.6
+ },
+ {
+  "text": "the",
+  "start": 72.6,
+  "end": 72.84
+ },
+ {
+  "text": "newspapers.",
+  "start": 72.84,
+  "end": 73.06
+ },
+ {
+  "text": "Nothing.",
+  "start": 74.32,
+  "end": 74.68
+ },
+ {
+  "text": "Poisson",
+  "start": 75.5,
+  "end": 76.04
+ },
+ {
+  "text": "is",
+  "start": 76.04,
+  "end": 76.26
+ },
+ {
+  "text": "too",
+  "start": 76.26,
+  "end": 76.44
+ },
+ {
+  "text": "ashamed",
+  "start": 76.44,
+  "end": 76.8
+ },
+ {
+  "text": "to",
+  "start": 76.8,
+  "end": 77.18
+ },
+ {
+  "text": "tell",
+  "start": 77.18,
+  "end": 77.36
+ },
+ {
+  "text": "the",
+  "start": 77.36,
+  "end": 77.54
+ },
+ {
+  "text": "police.",
+  "start": 77.54,
+  "end": 77.8
+ },
+ {
+  "text": "So",
+  "start": 78.46,
+  "end": 79.1
+ },
+ {
+  "text": "Lustig",
+  "start": 79.1,
+  "end": 79.64
+ },
+ {
+  "text": "goes",
+  "start": 79.64,
+  "end": 79.88
+ },
+ {
+  "text": "back",
+  "start": 79.88,
+  "end": 80.14
+ },
+ {
+  "text": "to",
+  "start": 80.14,
+  "end": 80.34
+ },
+ {
+  "text": "Paris",
+  "start": 80.34,
+  "end": 80.7
+ },
+ {
+  "text": "and",
+  "start": 80.7,
+  "end": 81.64
+ },
+ {
+  "text": "tries",
+  "start": 81.64,
+  "end": 81.88
+ },
+ {
+  "text": "to",
+  "start": 81.88,
+  "end": 82.14
+ },
+ {
+  "text": "sell",
+  "start": 82.14,
+  "end": 82.38
+ },
+ {
+  "text": "it",
+  "start": 82.38,
+  "end": 82.56
+ },
+ {
+  "text": "again.",
+  "start": 82.56,
+  "end": 82.84
+ },
+ {
+  "text": "New",
+  "start": 83.98,
+  "end": 84.44
+ },
+ {
+  "text": "dealers,",
+  "start": 84.44,
+  "end": 84.76
+ },
+ {
+  "text": "same",
+  "start": 85.18,
+  "end": 85.28
+ },
+ {
+  "text": "tower.",
+  "start": 85.28,
+  "end": 85.66
+ },
+ {
+  "text": "But",
+  "start": 86.7,
+  "end": 86.92
+ },
+ {
+  "text": "this",
+  "start": 86.92,
+  "end": 87.08
+ },
+ {
+  "text": "time",
+  "start": 87.08,
+  "end": 87.38
+ },
+ {
+  "text": "somebody",
+  "start": 87.38,
+  "end": 88.1
+ },
+ {
+  "text": "calls",
+  "start": 88.1,
+  "end": 88.4
+ },
+ {
+  "text": "the",
+  "start": 88.4,
+  "end": 88.62
+ },
+ {
+  "text": "police.",
+  "start": 88.62,
+  "end": 88.88
+ },
+ {
+  "text": "He",
+  "start": 89.9,
+  "end": 90.0
+ },
+ {
+  "text": "escapes",
+  "start": 90.0,
+  "end": 90.24
+ },
+ {
+  "text": "to",
+  "start": 90.24,
+  "end": 90.62
+ },
+ {
+  "text": "America.",
+  "start": 90.62,
+  "end": 90.92
+ },
+ {
+  "text": "There",
+  "start": 92.14,
+  "end": 92.38
+ },
+ {
+  "text": "he",
+  "start": 92.38,
+  "end": 92.58
+ },
+ {
+  "text": "even",
+  "start": 92.58,
+  "end": 92.78
+ },
+ {
+  "text": "tricks",
+  "start": 92.78,
+  "end": 93.04
+ },
+ {
+  "text": "Al",
+  "start": 93.04,
+  "end": 93.38
+ },
+ {
+  "text": "Capone.",
+  "start": 93.38,
+  "end": 93.88
+ },
+ {
+  "text": "Then",
+  "start": 94.9,
+  "end": 94.94
+ },
+ {
+  "text": "he",
+  "start": 94.94,
+  "end": 95.04
+ },
+ {
+  "text": "prints",
+  "start": 95.04,
+  "end": 95.24
+ },
+ {
+  "text": "fake",
+  "start": 95.24,
+  "end": 95.52
+ },
+ {
+  "text": "dollars",
+  "start": 95.52,
+  "end": 95.92
+ },
+ {
+  "text": "for",
+  "start": 95.92,
+  "end": 96.58
+ },
+ {
+  "text": "five",
+  "start": 96.58,
+  "end": 97.0
+ },
+ {
+  "text": "years.",
+  "start": 97.0,
+  "end": 97.36
+ },
+ {
+  "text": "Until",
+  "start": 98.4,
+  "end": 98.7
+ },
+ {
+  "text": "his",
+  "start": 98.7,
+  "end": 98.94
+ },
+ {
+  "text": "girlfriend",
+  "start": 98.94,
+  "end": 99.38
+ },
+ {
+  "text": "finds",
+  "start": 99.38,
+  "end": 99.8
+ },
+ {
+  "text": "out",
+  "start": 99.8,
+  "end": 100.24
+ },
+ {
+  "text": "about",
+  "start": 100.24,
+  "end": 100.58
+ },
+ {
+  "text": "another",
+  "start": 100.58,
+  "end": 100.92
+ },
+ {
+  "text": "woman.",
+  "start": 100.92,
+  "end": 101.4
+ },
+ {
+  "text": "She",
+  "start": 101.89,
+  "end": 102.24
+ },
+ {
+  "text": "makes",
+  "start": 102.24,
+  "end": 102.4
+ },
+ {
+  "text": "one",
+  "start": 102.4,
+  "end": 102.7
+ },
+ {
+  "text": "phone",
+  "start": 102.7,
+  "end": 103.02
+ },
+ {
+  "text": "call.",
+  "start": 103.02,
+  "end": 103.42
+ },
+ {
+  "text": "They",
+  "start": 104.66,
+  "end": 104.82
+ },
+ {
+  "text": "send",
+  "start": 104.82,
+  "end": 105.08
+ },
+ {
+  "text": "him",
+  "start": 105.08,
+  "end": 105.32
+ },
+ {
+  "text": "to",
+  "start": 105.32,
+  "end": 105.46
+ },
+ {
+  "text": "Alcatraz.",
+  "start": 105.46,
+  "end": 106.16
+ },
+ {
+  "text": "When",
+  "start": 107.3,
+  "end": 107.5
+ },
+ {
+  "text": "he",
+  "start": 107.5,
+  "end": 107.6
+ },
+ {
+  "text": "dies,",
+  "start": 107.6,
+  "end": 107.94
+ },
+ {
+  "text": "his",
+  "start": 108.48,
+  "end": 108.56
+ },
+ {
+  "text": "death",
+  "start": 108.56,
+  "end": 108.8
+ },
+ {
+  "text": "certificate",
+  "start": 108.8,
+  "end": 109.2
+ },
+ {
+  "text": "gives",
+  "start": 109.2,
+  "end": 109.66
+ },
+ {
+  "text": "his",
+  "start": 109.66,
+  "end": 109.86
+ },
+ {
+  "text": "job.",
+  "start": 109.86,
+  "end": 110.28
+ },
+ {
+  "text": "Apprentice",
+  "start": 111.3,
+  "end": 111.66
+ },
+ {
+  "text": "salesmen.",
+  "start": 111.66,
+  "end": 112.4
+ }
+]

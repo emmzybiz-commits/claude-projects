@@ -1,0 +1,77 @@
+{
+ "voice": "am_michael",
+ "speed": 1.15,
+ "duration": 45.37,
+ "shots": [
+  {
+   "start": 0.3,
+   "end": 4.42,
+   "text": "In this town, every time somebody lies, a streetlight goes out."
+  },
+  {
+   "start": 4.42,
+   "end": 6.407,
+   "text": "So nobody lies. Ever."
+  },
+  {
+   "start": 6.407,
+   "end": 10.292,
+   "text": "The baker says his bread is from yesterday. The light stays on."
+  },
+  {
+   "start": 10.292,
+   "end": 14.049,
+   "text": "My teacher says my drawing is ugly. The light stays on."
+  },
+  {
+   "start": 14.049,
+   "end": 17.679,
+   "text": "Even the mayor admits he can't sing. The light stays on."
+  },
+  {
+   "start": 17.679,
+   "end": 20.369,
+   "text": "Everybody tells the truth. Except me."
+  },
+  {
+   "start": 20.369,
+   "end": 23.273,
+   "text": "I told my mum I did my homework. Click."
+  },
+  {
+   "start": 23.273,
+   "end": 26.497,
+   "text": "I told my best friend I liked his haircut. Click."
+  },
+  {
+   "start": 26.497,
+   "end": 29.188,
+   "text": "By Friday, my whole street was dark."
+  },
+  {
+   "start": 29.188,
+   "end": 32.327,
+   "text": "The mayor called a town meeting. \"Who is the liar?\""
+  },
+  {
+   "start": 32.327,
+   "end": 34.655,
+   "text": "Everybody turned and looked at me."
+  },
+  {
+   "start": 34.655,
+   "end": 37.303,
+   "text": "So I stood up and said, \"It wasn't me.\""
+  },
+  {
+   "start": 37.303,
+   "end": 39.396,
+   "text": "And every light in town went out."
+  },
+  {
+   "start": 39.396,
+   "end": 45.372,
+   "text": "Then, in the dark, I heard the mayor whisper, \"Finally. Now I can lie too.\""
+  }
+ ]
+}
