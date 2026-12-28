@@ -301,6 +301,27 @@ else:
     cd.type = "ORTHO"; cd.ortho_scale = max(14, len(ids) * 1.6 * 16 / 9)
     world.color = (.3, .32, .36); scn.view_settings.exposure = 0
     r.filepath = os.path.join(tmp, "cast.png"); scn.frame_set(last); bpy.ops.render.render(write_still=True)
+    # face closeups: heads only, one row per character, one column per mood
+    from PIL import Image as Im, ImageDraw as Dr
+    MOODS = ("neutral", "happy", "sad", "shock", "angry")
+    for x in parts: x.hide_render = True
+    o2 = Vector((-900, 0, 0))
+    for row, cid in enumerate(ids):
+        for col, mood in enumerate(MOODS):
+            p = person({**CAST[cid], "size": 1.0}, mood, o2 + Vector(((col - 2) * 1.3, 0, -row * 1.5)), 0)
+            for x in p["parts"]:
+                x.hide_render = x.parent != p["head"]
+    cols_w, rows_h = len(MOODS) * 1.3, len(ids) * 1.5
+    r.resolution_x, r.resolution_y = 1500, round(1500 * rows_h / cols_w)
+    cam.location = o2 + Vector((0, -40, 2.15 - (len(ids) - 1) * .75))
+    cd.ortho_scale = max(cols_w, rows_h)
+    r.filepath = os.path.join(D, "faces.png"); bpy.ops.render.render(write_still=True)
+    face = Im.open(r.filepath).convert("RGB"); dr2 = Dr.Draw(face)
+    try: f2 = ImageFont.truetype("DejaVuSans.ttf", 24)
+    except OSError: f2 = ImageFont.load_default(24)
+    for row, cid in enumerate(ids):
+        dr2.text((10, row * face.height // len(ids) + 6), cid, font=f2, fill="white")
+    face.save(r.filepath); print("faces", r.filepath)
     W, Hh, TXT, COLS = 270, 480, 80, 4
     n = len(BOUNDS) + 1; sheet = Image.new("RGB", (W * COLS, (Hh + TXT) * math.ceil(n / COLS)), "#111")
     dr = ImageDraw.Draw(sheet)

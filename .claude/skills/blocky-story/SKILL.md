@@ -33,7 +33,7 @@ Writing defaults (from one creator's 16 Shorts plus this format; good defaults, 
 
     python .claude/skills/blocky-story/scripts/build.py <folder> board
 
-Show `board.png` (cast sheet, then one frame per shot). Check it yourself first: faces visible, speaker in frame, nothing clipping, no two shots alike. Fix `story.json` and rerun until the user approves. If a line changed, this re-voices it.
+First show `faces.png` (a closeup of every character in every mood) and get the faces approved: **STOP**. Then show `board.png` (cast sheet, then one frame per shot). Check it yourself first: faces visible, speaker in frame, nothing clipping, no two shots alike. Fix `story.json` and rerun until the user approves. If a line changed, this re-voices it.
 
 ## 4. Render
 
