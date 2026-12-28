@@ -20,6 +20,7 @@ with code, render the frames, and mix the final video locally.
 | [`motion-tests/`](motion-tests/) | Animation experiments: a koi pond, 3D ray-marched characters, and the same characters rendered in the pond style. Good starting points for learning the canvas + timeline approach. |
 | [`blocky-3d/`](blocky-3d/) | A blocky 3D story short scripted in Blender — *"In this town, every lie turns off a streetlight."* |
 | [`.claude/skills/blocky-story/`](.claude/skills/blocky-story/) | A Claude Code skill that makes a new blocky story short from a `story.json`: voice, storyboard, render, captions and sound. |
+| [`.claude/skills/anime-story/`](.claude/skills/anime-story/) | A skill for anime shorts with locked characters: approved sheets and face closeups, a Storyboarder file, then voice, captions and edit around generated shots. |
 | [`tools/`](tools/) | Helpers for text-to-speech (Kokoro), transcription and word timings (Whisper), image generation, and studying reference reels. |
 
 ## How a story is made

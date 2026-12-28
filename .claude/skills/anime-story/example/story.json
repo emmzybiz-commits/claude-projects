@@ -1,0 +1,9 @@
+{"id": "a01-letter", "title": "Your letter arrives tomorrow ✉️", "style": "hand-drawn 2D anime, clean lines, soft cel shading, warm evening light",
+ "voice": "af_heart", "speed": 1.1,
+ "cast": {"mira": "teen courier, short teal hair, amber eyes, oversized yellow raincoat, a plaster on her left cheek"},
+ "lines": [
+  {"say": "You just received a letter dated tomorrow.", "scene": 1, "who": ["mira"], "cam": "close", "action": "the envelope glows in her hands"},
+  {"say": "It is in your own handwriting.", "scene": 1, "who": ["mira"], "cam": "over the shoulder", "action": "she unfolds the page in the wind", "hot": ["own"]},
+  {"say": "It says: do not open your door.", "scene": 1, "who": ["mira"], "cam": "extreme close", "action": "her eyes widen", "hot": ["door"]},
+  {"say": "Then somebody knocks.", "scene": 2, "who": ["mira"], "cam": "wide", "action": "the door shakes, she steps back", "fx": "shake"}
+ ]}
