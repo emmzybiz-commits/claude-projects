@@ -1,0 +1,21 @@
+{"id": "s01-shadow", "title": "Your shadow leaves at 6 🌒", "voice": "am_michael", "speed": 1.15, "time": "dusk",
+ "cast": {
+  "you": {"shirt": "red", "pants": "navy", "skin": 1, "size": 0.85},
+  "mum": {"shirt": "orange", "pants": "brown", "skin": 0, "hat": "scarf"},
+  "baker": {"shirt": "white", "pants": "grey", "skin": 2, "hat": "chef"}},
+ "lines": [
+  {"say": "Your shadow just stood up without you.", "place": "street", "cam": "medium", "fx": "shake", "hot": ["shadow"],
+   "who": [{"id": "you", "at": [-0.8, 0], "mood": "shock"}, {"id": "shadow", "at": [0.9, 0.8], "do": "wave", "like": "you"}]},
+  {"say": "In your town, every shadow clocks out at six.", "place": "square", "cam": "wide", "move": "rise", "hot": ["six"],
+   "who": [{"id": "you", "at": [0, -2], "mood": "sad"}], "crowd": {"n": 14, "do": "idle"}},
+  {"say": "And nobody walks home without one.", "place": "street", "cam": "low", "move": "pull",
+   "who": [{"id": "mum", "at": [0, 0], "do": "run", "to": [0, -2.5], "mood": "shock"}]},
+  {"say": "The baker pays his shadow extra to stay.", "place": "bakery", "cam": "medium", "move": "orbit",
+   "who": [{"id": "baker", "at": [-0.8, 0], "do": "talk", "mood": "happy", "hold": "loaf"},
+           {"id": "shade2", "at": [0.9, 0], "like": "baker", "face": "baker"}]},
+  {"say": "But yours does not want money.", "place": "street", "cam": "close", "look": "shadow", "hot": ["yours"],
+   "who": [{"id": "shadow", "at": [0, 0], "like": "you", "mood": "angry"}]},
+  {"say": "It wants your name.", "place": "street", "cam": "medium", "fx": "dark", "time": "night", "hot": ["name"],
+   "who": [{"id": "shadow", "at": [-0.9, 0], "like": "you", "do": "point", "face": "you"},
+           {"id": "you", "at": [0.9, 0], "mood": "shock", "face": "shadow"}]}
+ ]}
